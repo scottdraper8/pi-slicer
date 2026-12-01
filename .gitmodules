@@ -1,0 +1,12 @@
+[submodule "packages/paneopticon"]
+	path = packages/paneopticon
+	url = git@github.com:scottdraper8/paneopticon.git
+	branch = main
+[submodule "packages/pi-deny"]
+	path = packages/pi-deny
+	url = git@github.com:scottdraper8/pi-deny.git
+	branch = main
+[submodule "packages/rosetta-pi"]
+	path = packages/rosetta-pi
+	url = git@github.com:scottdraper8/rosetta-pi.git
+	branch = main
