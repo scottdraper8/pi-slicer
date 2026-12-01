@@ -33,7 +33,7 @@
   },
   "scripts": {
     "check:policy": "node scripts/check-policy.ts",
-    "lint": "biome check . && markdownlint-cli2 \"**/*.md\" \"#node_modules\"",
+    "lint": "biome check . && markdownlint-cli2 \"**/*.md\" \"#node_modules\" \"#packages\"",
     "format": "biome check --write .",
     "typecheck": "tsc -p tsconfig.json",
     "check": "pnpm run check:policy && pnpm run lint && pnpm run typecheck"

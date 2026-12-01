@@ -1,7 +1,14 @@
 {
   "$schema": "https://biomejs.dev/schemas/2.6.9/schema.json",
   "files": {
-    "includes": ["footer/**", "scripts/**", "package.json", "tsconfig.json", "biome.json"]
+    "includes": [
+      "footer/**",
+      "scripts/**",
+      "package.json",
+      "tsconfig.json",
+      "biome.json",
+      "!!packages"
+    ]
   },
   "formatter": {
     "enabled": true,
