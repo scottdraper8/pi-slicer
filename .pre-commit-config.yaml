@@ -25,7 +25,7 @@ repos:
         entry: node_modules/.bin/tsc -p tsconfig.json
         language: system
         pass_filenames: false
-        files: '^((footer|scripts)/.*\.ts|tsconfig\.json|package\.json|pnpm-lock\.yaml)$'
+        files: '^((scripts)/.*\.ts|tsconfig\.json|package\.json|pnpm-lock\.yaml)$'
       - id: unstale-advisories
         name: Check locked dependencies for advisories
         entry: bash
