@@ -8,7 +8,7 @@ included here as a git submodule.
 | Package                                                    | Path                    | Purpose                                                   |
 | ---------------------------------------------------------- | ----------------------- | --------------------------------------------------------- |
 | [pi-deny](https://github.com/scottdraper8/pi-deny)         | `packages/pi-deny`      | Repository path policy for Pi's tools and shell commands  |
-| [rosetta-pi](https://github.com/scottdraper8/rosetta-pi)   | `packages/rosetta-pi`   | Claude Code, Codex, and Antigravity parity, goals, and session import |
+| [rosetta-pi](https://github.com/scottdraper8/rosetta-pi)   | `packages/rosetta-pi`   | Claude Code, Codex, and Antigravity parity and goals |
 
 ## Setup
 
